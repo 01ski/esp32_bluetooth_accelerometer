@@ -48,7 +48,7 @@ void loop() {
 
   // Linear acceleration in m/s^2, gravity removed.
   // Use Adafruit_BNO055::VECTOR_ACCELEROMETER instead to include gravity.
-  imu::Vector<3> accel = bno.getVector(Adafruit_BNO055::VECTOR_LINEARACCEL);
+  imu::Vector<3> accel = bno.getVector(Adafruit_BNO055::VECTOR_ACCELEROMETER);
 
   // One CSV line per sample: time_ms,x,y,z
   char line[64];
