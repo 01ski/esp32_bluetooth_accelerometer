@@ -7,7 +7,7 @@
 // BNO055 on the default ESP32 I2C pins: SDA = GPIO21, SCL = GPIO22.
 // Address is 0x28 (ADR pin low) or 0x29 (ADR pin high).
 static const uint8_t BNO055_ADDRESS = 0x28;
-static const uint32_t SAMPLE_PERIOD_MS = 20;  // 50 Hz
+static const uint32_t SAMPLE_PERIOD_MS = 10;  // 100 Hz
 
 // Active-high push button: wire it between 3.3V and GPIO16.
 // The internal pull-down keeps the pin LOW while the button is released.
